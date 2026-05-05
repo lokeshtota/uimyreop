@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 0 0% 0%;
+
+    --card: 120 60% 50%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+
+    --primary: 120 60% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 120 50% 80%;
+    --secondary-foreground: 0 0% 0%;
+
+    --muted: 120 40% 85%;
+    --muted-foreground: 0 0% 0%;
+
+    --accent: 120 50% 75%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 120 40% 75%;
+    --input: 120 40% 75%;
+    --ring: 120 60% 50%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 270 60% 70%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 270 60% 70%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 270 50% 80%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 270 50% 70%;
+    --sidebar-ring: 270 60% 70%;
+
+    --stat-border: 120 50% 70%;
+    --schedule-border: 120 55% 65%;
+    --success: 120 60% 50%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .card-ui {
+    @apply rounded-2xl p-5 shadow-md border;
+    background-color: hsl(var(--primary));
+    border: 2px solid hsl(var(--primary));
+    color: hsl(var(--primary-foreground));
+    transition: all 0.25s ease;
+  }
+
+  .card-ui:hover {
+    @apply shadow-lg;
+    transform: translateY(-4px);
+    border-color: hsl(var(--primary));
+  }
+
+  header {
+    background-color: hsl(270 60% 70%) !important;
+  }
+
+  aside {
+    background-color: hsl(270 60% 70%) !important;
+  }
+
+  input {
+    color: #000000 !important;
+  }
+
+  input::placeholder {
+    color: #666666 !important;
+  }
+
+  label {
+    color: #000000 !important;
+  }
+
+  button {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+  }
+
+  button:hover {
+    background-color: #333333 !important;
+  }
+
+  .status-scheduled {
+    background-color: #fbbf24 !important;
+    color: #ffffff !important;
+  }
+
+  .status-completed {
+    background-color: #a855f7 !important;
+    color: #ffffff !important;
+  }
+
+  .status-paid {
+    background-color: #a855f7 !important;
+    color: #ffffff !important;
+  }
+
+  .status-planned {
+    background-color: #60a5fa !important;
+    color: #ffffff !important;
+  }
+
+  .status-yellow {
+    background-color: #fbbf24 !important;
+    color: #ffffff !important;
+  }
+
+  .status-purple {
+    background-color: #a855f7 !important;
+    color: #ffffff !important;
+  }
+
+  .status-lightblue {
+    background-color: #60a5fa !important;
+    color: #ffffff !important;
+  }
+
+  th {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+  }
+
+  tbody tr:nth-child(odd) {
+    background-color: #22c55e !important;
+    color: #000000 !important;
+  }
+
+  tbody tr:nth-child(even) {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+}
